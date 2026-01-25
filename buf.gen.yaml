@@ -1,0 +1,23 @@
+version: v2
+plugins:
+  # backend
+  - local: protoc-gen-go
+    out: backend/gen
+    opt: paths=source_relative
+  - local: protoc-gen-connect-go
+    out: backend/gen
+    opt:
+      - paths=source_relative
+      - simple
+  # frontend
+  - remote: buf.build/connectrpc/es
+    out: frontend/src/gen
+    opt: target=ts
+managed:
+  enabled: true
+  override:
+    - file_option: go_package_prefix
+      value: github.com/satokiy/try-connect-grpc/backend/gen
+  disable:
+    - file_option: go_package
+      module: buf.build/bufbuild/protovalidate
