@@ -10,8 +10,9 @@ plugins:
       - paths=source_relative
       - simple
   # frontend
-  - remote: buf.build/connectrpc/es
+  - local: protoc-gen-es
     out: frontend/src/gen
+    include_imports: true # validateのの依存関係を含めるため
     opt: target=ts
 managed:
   enabled: true
