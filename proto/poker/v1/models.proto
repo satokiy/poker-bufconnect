@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package poker.v1;
+
+option go_package = "github.com/satokiy/try-connect-grpc/gen/poker/v1:pokerv1";
+
+import "buf/validate/validate.proto";
+
+enum Suit {
+  SUIT_UNSPECIFIED = 0;
+  SUIT_HEARTS = 1;
+  SUIT_DIAMONDS = 2;
+  SUIT_CLUBS = 3;
+  SUIT_SPADES = 4;
+}
+
+enum Rank {
+    RANK_UNSPECIFIED = 0;
+    RANK_ACE = 1;
+    RANK_TWO = 2;
+    RANK_THREE = 3;
+    RANK_FOUR = 4;
+    RANK_FIVE = 5;
+    RANK_SIX = 6;
+    RANK_SEVEN = 7;
+    RANK_EIGHT = 8;
+    RANK_NINE = 9;
+    RANK_TEN = 10;
+    RANK_JACK = 11;
+    RANK_QUEEN = 12;
+    RANK_KING = 13;
+}
+
+message Card {
+  Suit suit = 1 [(buf.validate.field).enum.defined_only = true];
+  Rank rank = 2 [(buf.validate.field).enum.defined_only = true];
+}
+

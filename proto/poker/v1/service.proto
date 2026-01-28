@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package poker.v1;
+
+option go_package = "github.com/satokiy/try-connect-grpc/gen/poker/v1:pokerv1";
+
+import "buf/validate/validate.proto";
+import "poker/v1/models.proto";
+
+message DrawRequest {
+  int32 count = 1 [(buf.validate.field).int32 = {
+    gte: 1,
+    lte: 5
+  }];
+}
+
+message DrawResponse {
+  repeated Card cards = 1;
+}
+
+message ExchangeRequest {
+  repeated int32 card_indices = 1 [(buf.validate.field).repeated = {
+    min_items: 0,
+    max_items: 5,
+    items: {
+      int32: {
+        gte: 0,
+        lte: 4
+      }
+    }
+  }];
+
+  repeated Card current_hand = 2 [(buf.validate.field).repeated = {
+    min_items: 5,
+    max_items: 5
+  }];
+}
+
+message ExchangeResponse {
+ repeated Card new_hand = 1;
+ repeated Card exchanged_cards = 2;
+}
+
+
+service PokerService {
+  rpc Draw(DrawRequest) returns (DrawResponse) {}
+
+  rpc Exchange(ExchangeRequest) returns (ExchangeResponse) {}
+}
