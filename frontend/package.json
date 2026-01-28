@@ -24,7 +24,6 @@
   "devDependencies": {
     "@bufbuild/buf": "^1.64.0",
     "@bufbuild/protoc-gen-es": "^2.11.0",
-    "@connectrpc/protoc-gen-connect-es": "^2.0.0",
     "@tanstack/devtools-vite": "^0.3.11",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/react": "^16.2.0",
