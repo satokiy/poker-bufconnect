@@ -232,8 +232,8 @@ const file_poker_v1_service_proto_rawDesc = "" +
 	"\x0fexchanged_cards\x18\x02 \x03(\v2\x0e.poker.v1.CardR\x0eexchangedCards2\x8c\x01\n" +
 	"\fPokerService\x127\n" +
 	"\x04Draw\x12\x15.poker.v1.DrawRequest\x1a\x16.poker.v1.DrawResponse\"\x00\x12C\n" +
-	"\bExchange\x12\x19.poker.v1.ExchangeRequest\x1a\x1a.poker.v1.ExchangeResponse\"\x00B\x9f\x01\n" +
-	"\fcom.poker.v1B\fServiceProtoP\x01Z@github.com/satokiy/try-connect-grpc/backend/gen/poker/v1;pokerv1\xa2\x02\x03PXX\xaa\x02\bPoker.V1\xca\x02\bPoker\\V1\xe2\x02\x14Poker\\V1\\GPBMetadata\xea\x02\tPoker::V1b\x06proto3"
+	"\bExchange\x12\x19.poker.v1.ExchangeRequest\x1a\x1a.poker.v1.ExchangeResponse\"\x00B\x99\x01\n" +
+	"\fcom.poker.v1B\fServiceProtoP\x01Z:github.com/satokiy/poker-grpc/backend/gen/poker/v1;pokerv1\xa2\x02\x03PXX\xaa\x02\bPoker.V1\xca\x02\bPoker\\V1\xe2\x02\x14Poker\\V1\\GPBMetadata\xea\x02\tPoker::V1b\x06proto3"
 
 var (
 	file_poker_v1_service_proto_rawDescOnce sync.Once

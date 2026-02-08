@@ -1,4 +1,4 @@
-module github.com/satokiy/try-connect-grpc
+module github.com/satokiy/poker-grpc
 
 go 1.25.6
 

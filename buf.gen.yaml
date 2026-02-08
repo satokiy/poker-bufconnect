@@ -18,7 +18,7 @@ managed:
   enabled: true
   override:
     - file_option: go_package_prefix
-      value: github.com/satokiy/try-connect-grpc/backend/gen
+      value: github.com/satokiy/poker-grpc/backend/gen
   disable:
     - file_option: go_package
       module: buf.build/bufbuild/protovalidate
