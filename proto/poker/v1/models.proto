@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package poker.v1;
 
-option go_package = "github.com/satokiy/poker-grpc/gen/poker/v1:pokerv1";
+option go_package = "github.com/satokiy/poker-bufconnect/gen/poker/v1:pokerv1";
 
 import "buf/validate/validate.proto";
 

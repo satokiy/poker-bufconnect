@@ -245,8 +245,8 @@ const file_poker_v1_models_proto_rawDesc = "" +
 	"\tRANK_JACK\x10\v\x12\x0e\n" +
 	"\n" +
 	"RANK_QUEEN\x10\f\x12\r\n" +
-	"\tRANK_KING\x10\rB\x98\x01\n" +
-	"\fcom.poker.v1B\vModelsProtoP\x01Z:github.com/satokiy/poker-grpc/backend/gen/poker/v1;pokerv1\xa2\x02\x03PXX\xaa\x02\bPoker.V1\xca\x02\bPoker\\V1\xe2\x02\x14Poker\\V1\\GPBMetadata\xea\x02\tPoker::V1b\x06proto3"
+	"\tRANK_KING\x10\rB\x9e\x01\n" +
+	"\fcom.poker.v1B\vModelsProtoP\x01Z@github.com/satokiy/poker-bufconnect/backend/gen/poker/v1;pokerv1\xa2\x02\x03PXX\xaa\x02\bPoker.V1\xca\x02\bPoker\\V1\xe2\x02\x14Poker\\V1\\GPBMetadata\xea\x02\tPoker::V1b\x06proto3"
 
 var (
 	file_poker_v1_models_proto_rawDescOnce sync.Once

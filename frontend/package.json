@@ -1,5 +1,5 @@
 {
-  "name": "poker-grpc-frontend",
+  "name": "poker-bufconnect-frontend",
   "private": true,
   "type": "module",
   "scripts": {

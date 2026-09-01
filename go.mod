@@ -1,4 +1,4 @@
-module github.com/satokiy/poker-grpc
+module github.com/satokiy/poker-bufconnect
 
 go 1.25.6
 

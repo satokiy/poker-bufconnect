@@ -9,8 +9,8 @@ import (
 	connectcors "connectrpc.com/cors"
 	"connectrpc.com/validate"
 	"github.com/rs/cors"
-	greetv1 "github.com/satokiy/poker-grpc/backend/gen/greet/v1"
-	"github.com/satokiy/poker-grpc/backend/gen/greet/v1/greetv1connect"
+	greetv1 "github.com/satokiy/poker-bufconnect/backend/gen/greet/v1"
+	"github.com/satokiy/poker-bufconnect/backend/gen/greet/v1/greetv1connect"
 )
 
 type GreetServer struct{}
